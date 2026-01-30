@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-01-01",
+    "localName": "Año Nuevo",
+    "type": "National"
+  },
+  {
+    "date": "2026-01-05",
+    "localName": "Día de Reyes (Lunes Bancario)",
+    "type": "Bank"
+  },
+  {
+    "date": "2026-02-16",
+    "localName": "Carnaval",
+    "type": "National"
+  },
+  {
+    "date": "2026-02-17",
+    "localName": "Carnaval",
+    "type": "National"
+  },
+  {
+    "date": "2026-03-19",
+    "localName": "Día de San José",
+    "type": "Bank"
+  }
+]
